@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shyam Sedai — Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- Noise overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-logo">
+            <span class="logo-bracket">{</span>
+            <span class="logo-text">SS</span>
+            <span class="logo-bracket">}</span>
+        </div>
+        <div class="nav-links">
+            <a href="#about" class="nav-link" data-text="About">About</a>
+            <a href="#skills" class="nav-link" data-text="Skills">Skills</a>
+            <a href="#work" class="nav-link" data-text="Work">Work</a>
+            <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#work" class="mobile-link">Work</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="tag-dot"></span>
+                <span class="tag-text">Available for opportunities</span>
+            </div>
+            <h1 class="hero-name">
+                <span class="name-line">
+                    <span class="char-reveal">Shyam</span>
+                </span>
+                <span class="name-line name-line-indent">
+                    <span class="char-reveal">Sedai</span>
+                    <span class="hero-accent"></span>
+                </span>
+            </h1>
+            <div class="hero-role">
+                <div class="terminal-line">
+                    <span class="terminal-prompt">$</span>
+                    <span class="typed-text" id="typedText"></span>
+                    <span class="terminal-cursor">_</span>
+                </div>
+            </div>
+            <div class="hero-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Stack</span>
+                    <span class="meta-value">Java + React</span>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-label">Focus</span>
+                    <span class="meta-value">Full Stack Development</span>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-label">Approach</span>
+                    <span class="meta-value">Scalable Solutions</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll</span>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">01</span>
+                <span class="label-line"></span>
+                <span class="label-text">About</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-left">
+                    <div class="about-photo-wrapper">
+                        <div class="photo-frame">
+                            <div class="photo-placeholder">
+                                <span class="photo-initials">SS</span>
+                                <div class="photo-glitch"></div>
+                            </div>
+                        </div>
+                        <div class="photo-decoration">
+                            <svg viewBox="0 0 200 200" class="photo-svg">
+                                <circle cx="100" cy="100" r="95" fill="none" stroke="var(--accent)" stroke-width="0.5" stroke-dasharray="5 5" class="rotating-circle"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-number" data-count="7">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Shipped</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-count="100">0</span><span class="stat-plus">%</span>
+                            <span class="stat-label">Commitment</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <h2 class="about-title">
+                        Building <span class="text-accent">digital experiences</span> that scale.
+                    </h2>
+                    <div class="about-text">
+                        <p>As a Full Stack Software Developer with deep expertise in <strong>Java</strong> and <strong>React</strong>, I architect and build complex software applications from the ground up. My approach combines clean, efficient code with thoughtful user experience design.</p>
+                        <p>I specialize in developing end-to-end solutions for web-based applications, designing systems that are scalable, performant, and highly functional. From backend APIs to interactive frontends, I deliver the full picture.</p>
+                        <p>Beyond code, I bring strong project management and communication skills to every engagement, ensuring alignment across stakeholders and on-time delivery. I'm passionate about emerging technologies and committed to continuous growth.</p>
+                    </div>
+                    <div class="about-cta">
+                        <a href="https://www.linkedin.com/in/shyamsedai/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <span class="btn-text">LinkedIn Profile</span>
+                            <span class="btn-icon">&rarr;</span>
+                        </a>
+                        <a href="https://github.com/sedai77" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <span class="btn-text">GitHub</span>
+                            <span class="btn-icon">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">02</span>
+                <span class="label-line"></span>
+                <span class="label-text">Skills</span>
+            </div>
+            <div class="skills-layout">
+                <div class="skills-header">
+                    <h2 class="skills-title">Tech Stack<br><span class="text-accent">& Expertise</span></h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="java">
+                        <div class="skill-card-inner">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9.5 2C10.5 5 7.5 7 5.5 9C3.5 11 5.5 14 9 14C6 16 3 14 3 11C3 8 6 5 9.5 2Z"/>
+                                    <path d="M14.5 2C15.5 5 12.5 7 10.5 9C8.5 11 10.5 14 14 14C11 16 8 14 8 11C8 8 11 5 14.5 2Z"/>
+                                    <path d="M4 18C4 18 6 17 12 17C18 17 20 18 20 18"/>
+                                    <path d="M6 21C6 21 8 20 12 20C16 20 18 21 18 21"/>
+                                </svg>
+                            </div>
+                            <h3 class="skill-name">Java</h3>
+                            <p class="skill-desc">Enterprise-grade backend systems, RESTful APIs, microservices architecture</p>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="react">
+                        <div class="skill-card-inner">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="2"/>
+                                    <ellipse cx="12" cy="12" rx="10" ry="4"/>
+                                    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>
+                                    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>
+                                </svg>
+                            </div>
+                            <h3 class="skill-name">React</h3>
+                            <p class="skill-desc">Modern UI development, state management, component architecture</p>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="fullstack">
+                        <div class="skill-card-inner">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                    <line x1="8" y1="21" x2="16" y2="21"/>
+                                    <line x1="12" y1="17" x2="12" y2="21"/>
+                                    <polyline points="7 8 5 10 7 12"/>
+                                    <polyline points="17 8 19 10 17 12"/>
+                                    <line x1="14" y1="7" x2="10" y2="13"/>
+                                </svg>
+                            </div>
+                            <h3 class="skill-name">Full Stack</h3>
+                            <p class="skill-desc">End-to-end web applications, database design, API integration</p>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="devops">
+                        <div class="skill-card-inner">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                                    <path d="M2 17L12 22L22 17"/>
+                                    <path d="M2 12L12 17L22 12"/>
+                                </svg>
+                            </div>
+                            <h3 class="skill-name">Architecture</h3>
+                            <p class="skill-desc">Scalable system design, CI/CD pipelines, cloud deployment</p>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-marquee">
+                    <div class="marquee-track">
+                        <span>JavaScript</span><span class="marquee-dot"></span>
+                        <span>TypeScript</span><span class="marquee-dot"></span>
+                        <span>Java</span><span class="marquee-dot"></span>
+                        <span>Spring Boot</span><span class="marquee-dot"></span>
+                        <span>React</span><span class="marquee-dot"></span>
+                        <span>Next.js</span><span class="marquee-dot"></span>
+                        <span>Node.js</span><span class="marquee-dot"></span>
+                        <span>PostgreSQL</span><span class="marquee-dot"></span>
+                        <span>MongoDB</span><span class="marquee-dot"></span>
+                        <span>REST APIs</span><span class="marquee-dot"></span>
+                        <span>Git</span><span class="marquee-dot"></span>
+                        <span>Docker</span><span class="marquee-dot"></span>
+                        <span>AWS</span><span class="marquee-dot"></span>
+                        <span>HTML/CSS</span><span class="marquee-dot"></span>
+                        <!-- Duplicate for seamless loop -->
+                        <span>JavaScript</span><span class="marquee-dot"></span>
+                        <span>TypeScript</span><span class="marquee-dot"></span>
+                        <span>Java</span><span class="marquee-dot"></span>
+                        <span>Spring Boot</span><span class="marquee-dot"></span>
+                        <span>React</span><span class="marquee-dot"></span>
+                        <span>Next.js</span><span class="marquee-dot"></span>
+                        <span>Node.js</span><span class="marquee-dot"></span>
+                        <span>PostgreSQL</span><span class="marquee-dot"></span>
+                        <span>MongoDB</span><span class="marquee-dot"></span>
+                        <span>REST APIs</span><span class="marquee-dot"></span>
+                        <span>Git</span><span class="marquee-dot"></span>
+                        <span>Docker</span><span class="marquee-dot"></span>
+                        <span>AWS</span><span class="marquee-dot"></span>
+                        <span>HTML/CSS</span><span class="marquee-dot"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="section work" id="work">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">03</span>
+                <span class="label-line"></span>
+                <span class="label-text">Work</span>
+            </div>
+            <h2 class="work-title">Selected <span class="text-accent">Projects</span></h2>
+            <div class="projects-grid">
+                <a href="https://volantesoft.com/" target="_blank" rel="noopener noreferrer" class="project-card project-card-featured">
+                    <div class="project-preview">
+                        <div class="project-browser">
+                            <div class="browser-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="browser-url">volantesoft.com</div>
+                        </div>
+                        <div class="project-thumbnail" style="--hue: 220">
+                            <span class="project-thumb-text">VS</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-year">2024</div>
+                        <h3 class="project-name">VolanteSoft</h3>
+                        <p class="project-desc">Software solutions platform with modern architecture and seamless user experience.</p>
+                        <div class="project-tags">
+                            <span>Full Stack</span><span>Web Platform</span>
+                        </div>
+                        <span class="project-link-text">Visit Site <span>&rarr;</span></span>
+                    </div>
+                </a>
+
+                <a href="https://theaspencapital.com/" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-preview">
+                        <div class="project-browser">
+                            <div class="browser-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="browser-url">theaspencapital.com</div>
+                        </div>
+                        <div class="project-thumbnail" style="--hue: 160">
+                            <span class="project-thumb-text">AC</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">The Aspen Capital</h3>
+                        <p class="project-desc">Financial services web platform with professional design and secure architecture.</p>
+                        <div class="project-tags">
+                            <span>Finance</span><span>Web App</span>
+                        </div>
+                        <span class="project-link-text">Visit Site <span>&rarr;</span></span>
+                    </div>
+                </a>
+
+                <a href="https://dearbornone.com/" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-preview">
+                        <div class="project-browser">
+                            <div class="browser-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="browser-url">dearbornone.com</div>
+                        </div>
+                        <div class="project-thumbnail" style="--hue: 280">
+                            <span class="project-thumb-text">D1</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">Dearborn One</h3>
+                        <p class="project-desc">Corporate web presence with clean UI and optimized performance.</p>
+                        <div class="project-tags">
+                            <span>Corporate</span><span>Frontend</span>
+                        </div>
+                        <span class="project-link-text">Visit Site <span>&rarr;</span></span>
+                    </div>
+                </a>
+
+                <a href="https://ana1983.org/" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-preview">
+                        <div class="project-browser">
+                            <div class="browser-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="browser-url">ana1983.org</div>
+                        </div>
+                        <div class="project-thumbnail" style="--hue: 30">
+                            <span class="project-thumb-text">AN</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">ANA 1983</h3>
+                        <p class="project-desc">Organization web platform with dynamic content management system.</p>
+                        <div class="project-tags">
+                            <span>Organization</span><span>CMS</span>
+                        </div>
+                        <span class="project-link-text">Visit Site <span>&rarr;</span></span>
+                    </div>
+                </a>
+
+                <a href="https://www.springseventhub.com/" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-preview">
+                        <div class="project-browser">
+                            <div class="browser-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="browser-url">springseventhub.com</div>
+                        </div>
+                        <div class="project-thumbnail" style="--hue: 340">
+                            <span class="project-thumb-text">S7</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">Spring Event Hub</h3>
+                        <p class="project-desc">Event and community hub platform with interactive features.</p>
+                        <div class="project-tags">
+                            <span>Community</span><span>Platform</span>
+                        </div>
+                        <span class="project-link-text">Visit Site <span>&rarr;</span></span>
+                    </div>
+                </a>
+
+                <a href="https://nepalchunab.xyz/" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-preview">
+                        <div class="project-browser">
+                            <div class="browser-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="browser-url">nepalchunab.xyz</div>
+                        </div>
+                        <div class="project-thumbnail" style="--hue: 120">
+                            <span class="project-thumb-text">NC</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">Nepal Chunab</h3>
+                        <p class="project-desc">Information portal with real-time data and responsive design.</p>
+                        <div class="project-tags">
+                            <span>Portal</span><span>Data</span>
+                        </div>
+                        <span class="project-link-text">Visit Site <span>&rarr;</span></span>
+                    </div>
+                </a>
+
+                <a href="http://enewsnepal.com/" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-preview">
+                        <div class="project-browser">
+                            <div class="browser-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="browser-url">enewsnepal.com</div>
+                        </div>
+                        <div class="project-thumbnail" style="--hue: 200">
+                            <span class="project-thumb-text">EN</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">eNews Nepal</h3>
+                        <p class="project-desc">News media platform with dynamic content delivery and modern interface.</p>
+                        <div class="project-tags">
+                            <span>Media</span><span>CMS</span>
+                        </div>
+                        <span class="project-link-text">Visit Site <span>&rarr;</span></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-number">04</span>
+                <span class="label-line"></span>
+                <span class="label-text">Contact</span>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-left">
+                    <h2 class="contact-title">
+                        Let's build<br>
+                        <span class="text-accent">something great</span><br>
+                        together.
+                    </h2>
+                </div>
+                <div class="contact-right">
+                    <div class="contact-links">
+                        <a href="mailto:shyam.sedai3@gmail.com" class="contact-link-card">
+                            <div class="contact-link-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,4 12,13 2,4"/></svg>
+                            </div>
+                            <div class="contact-link-info">
+                                <span class="contact-link-label">Email</span>
+                                <span class="contact-link-value">shyam.sedai3@gmail.com</span>
+                            </div>
+                            <span class="contact-link-arrow">&rarr;</span>
+                        </a>
+                        <a href="https://github.com/sedai77" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                            <div class="contact-link-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </div>
+                            <div class="contact-link-info">
+                                <span class="contact-link-label">GitHub</span>
+                                <span class="contact-link-value">github.com/sedai77</span>
+                            </div>
+                            <span class="contact-link-arrow">&rarr;</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shyamsedai/" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                            <div class="contact-link-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                            </div>
+                            <div class="contact-link-info">
+                                <span class="contact-link-label">LinkedIn</span>
+                                <span class="contact-link-value">linkedin.com/in/shyamsedai</span>
+                            </div>
+                            <span class="contact-link-arrow">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <span class="footer-logo">
+                    <span class="logo-bracket">{</span>
+                    <span class="logo-text">SS</span>
+                    <span class="logo-bracket">}</span>
+                </span>
+                <span class="footer-copy">&copy; 2025 Shyam Sedai</span>
+            </div>
+            <div class="footer-right">
+                <span class="footer-note">Designed & Built with passion</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
