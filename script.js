@@ -23,7 +23,7 @@ function animateTrail() {
 animateTrail();
 
 // Cursor hover effect on interactive elements
-const hoverTargets = document.querySelectorAll('a, button, .skill-card, .project-card, .contact-link-card, .btn');
+const hoverTargets = document.querySelectorAll('a, button, .skill-card, .project-card, .contact-link-card, .btn, .timeline-card');
 hoverTargets.forEach(target => {
     target.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
     target.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
@@ -103,37 +103,52 @@ setTimeout(typeEffect, 1500);
 const particlesContainer = document.getElementById('heroParticles');
 
 function createParticles() {
-    const count = window.innerWidth < 768 ? 20 : 40;
+    const count = window.innerWidth < 768 ? 30 : 60;
     for (let i = 0; i < count; i++) {
         const particle = document.createElement('div');
+        const size = Math.random() * 4 + 2; // 2-6px
+        const isGreen = Math.random() > 0.4;
+        const opacity = (Math.random() * 0.4 + 0.35).toFixed(2); // 0.35–0.75
+        const color = isGreen
+            ? `rgba(110, 231, 183, ${opacity})`
+            : `rgba(129, 140, 248, ${opacity})`;
+        const glow = isGreen
+            ? `0 0 ${Math.round(size * 3)}px rgba(110, 231, 183, 0.4)`
+            : `0 0 ${Math.round(size * 3)}px rgba(129, 140, 248, 0.35)`;
+        const duration = Math.random() * 12 + 8; // 8-20s
+        const delay = Math.random() * -20;
+        const dirX = (Math.random() - 0.5) * 300;
+        const dirY = -(Math.random() * 350 + 150);
+
         particle.style.cssText = `
             position: absolute;
-            width: ${Math.random() * 3 + 1}px;
-            height: ${Math.random() * 3 + 1}px;
-            background: ${Math.random() > 0.5 ? 'rgba(110, 231, 183, 0.3)' : 'rgba(129, 140, 248, 0.2)'};
+            width: ${size}px;
+            height: ${size}px;
+            background: ${color};
+            box-shadow: ${glow};
             border-radius: 50%;
             left: ${Math.random() * 100}%;
             top: ${Math.random() * 100}%;
-            animation: float-particle ${Math.random() * 10 + 10}s linear infinite;
-            animation-delay: ${Math.random() * -20}s;
+            animation: fp-${i} ${duration}s linear infinite;
+            animation-delay: ${delay}s;
             pointer-events: none;
         `;
         particlesContainer.appendChild(particle);
+
+        // Each particle gets its own keyframe for varied movement
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fp-${i} {
+                0% { transform: translate(0, 0) scale(1); opacity: 0; }
+                8% { opacity: ${opacity}; }
+                85% { opacity: ${opacity}; }
+                100% { transform: translate(${dirX}px, ${dirY}px) scale(0.2); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
     }
 }
 createParticles();
-
-// Add particle animation
-const particleStyle = document.createElement('style');
-particleStyle.textContent = `
-    @keyframes float-particle {
-        0% { transform: translate(0, 0) scale(1); opacity: 0; }
-        10% { opacity: 1; }
-        90% { opacity: 1; }
-        100% { transform: translate(${Math.random() > 0.5 ? '' : '-'}${Math.random() * 200}px, -${Math.random() * 400 + 200}px) scale(0); opacity: 0; }
-    }
-`;
-document.head.appendChild(particleStyle);
 
 // ===========================
 // Scroll Reveal
@@ -141,6 +156,12 @@ document.head.appendChild(particleStyle);
 function addRevealClasses() {
     // About section
     document.querySelectorAll('.about-title, .about-text, .about-cta, .about-photo-wrapper, .about-stats, .stat-card').forEach((el, i) => {
+        el.classList.add('reveal');
+        if (i > 0) el.classList.add(`reveal-delay-${Math.min(i, 4)}`);
+    });
+
+    // Experience
+    document.querySelectorAll('.experience-title, .timeline-item').forEach((el, i) => {
         el.classList.add('reveal');
         if (i > 0) el.classList.add(`reveal-delay-${Math.min(i, 4)}`);
     });
@@ -177,7 +198,7 @@ const revealObserver = new IntersectionObserver((entries) => {
     rootMargin: '0px 0px -50px 0px'
 });
 
-document.querySelectorAll('.reveal, .skill-card').forEach(el => {
+document.querySelectorAll('.reveal, .skill-card, .timeline-item').forEach(el => {
     revealObserver.observe(el);
 });
 
